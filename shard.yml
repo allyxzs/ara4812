@@ -1,0 +1,10 @@
+name: ara4812
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Garment Patternmaking Chronicler — garment patternmaking chronicler with timeline, milestones, notes and retrospective (ARA 4812, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4812:
+    main: src/main.cr
