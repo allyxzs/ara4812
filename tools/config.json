@@ -1,0 +1,33 @@
+{
+ "n": 4812,
+ "name": "Garment Patternmaking Chronicler",
+ "function": "garment patternmaking chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ffc6ff",
+ "layout": "loom",
+ "port": 48120,
+ "defaults": [
+  28.0,
+  7.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  21.0,
+  2.62,
+  28.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (patterns and blocks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M36 18 h40 l14 26 -12 8 v50 H42 V52 L30 44 Z\" fill=\"none\" stroke=\"#ffc6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M42 68 h36 M60 52 v50\" stroke=\"#ffc6ff\" stroke-width=\"4\" stroke-dasharray=\"6 6\"/></svg>"
+}
